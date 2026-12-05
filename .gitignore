@@ -32,3 +32,9 @@ frontend/dist/
 
 # Unused third-party project
 /vendor/
+
+# Temporary clean verification environment
+.venv_clean/
+
+# Historical data excluded pending redistribution permission
+data/historical/market_history.csv
